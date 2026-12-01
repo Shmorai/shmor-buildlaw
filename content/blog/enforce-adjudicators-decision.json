@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-01",
+  "date": "2026-12-01",
+  "slug": "blog/enforce-adjudicators-decision",
+  "type": "post",
+  "title": "How to Enforce an Adjudicator's Decision (UK Guide)",
+  "description": "How to enforce an adjudicator's decision in the UK: the binding effect, asking for payment, summary judgment in the TCC and the limited defences.",
+  "h1": "How to enforce an adjudicator's decision when the other side won't pay",
+  "eyebrow": "Guide · Disputes",
+  "intro": "You have won your adjudication, but the money has not arrived. An adjudicator's decision is binding straight away, yet an adjudicator cannot make anyone pay: only a court can do that. This guide explains the route from decision to cash: what the Construction Act says, the first steps, how enforcement works in the Technology and Construction Court (TCC), and the limited arguments that can stop it. Position as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1551120239-3d20b45dcda7",
+    "alt": "Shelves of assorted books",
+    "credit": "John Cameron",
+    "creditUrl": "https://unsplash.com/@john_cameron"
+  },
+  "keywords": [
+    "enforce adjudicator's decision",
+    "adjudication enforcement",
+    "enforcing an adjudication award",
+    "adjudicator's decision not paid",
+    "summary judgment adjudication",
+    "adjudication enforcement tcc",
+    "adjudicator decision binding",
+    "what if the other party ignores an adjudicator's decision",
+    "construction adjudication enforcement uk",
+    "jurisdiction challenge adjudication"
+  ],
+  "cardText": "Won your adjudication but not been paid? How enforcement works: binding effect, the TCC, summary judgment and the limited defences.",
+  "sections": [
+    {
+      "h2": "Is an adjudicator's decision binding?",
+      "html": "<p>Yes. Section 108(3) of the Housing Grants, Construction and Regeneration Act 1996 (the Construction Act) requires the contract to say that the adjudicator's decision is <strong>binding until the dispute is finally determined</strong> by legal proceedings, by arbitration or by agreement (legislation.gov.uk). In practice that means the losing party must comply now, and can only re-argue the dispute later in court or arbitration if the contract allows and the time limits are met.</p><p>This is the \"pay now, argue later\" principle. It is why adjudication is so useful to a contractor or subcontractor chasing cash flow, and why the process runs to the tight timetable described in our <a href=\"/blog/adjudication-timetable-28-days/\">28-day adjudication timetable</a> guide. It is also why you should read the decision carefully before acting: it tells you what must be paid, by whom and by when.</p>"
+    },
+    {
+      "h2": "Step 1: Read the decision and ask for payment",
+      "html": "<p>Check what the adjudicator actually ordered: the sum, who pays it, any interest, the adjudicator's fees, and the date for compliance. If no date is stated, the decision often takes effect as soon as it is communicated, but check the contract and the adjudication rules that apply, such as the Scheme for Construction Contracts if the contract has no compliant procedure.</p><ul><li><strong>Write to the other side</strong> enclosing the decision and asking for payment by a clear date. Keep the tone factual.</li><li><strong>Check for clerical errors.</strong> Section 108(3A) lets an adjudicator correct a clerical or typographical error, so ask quickly if a figure looks wrong.</li><li><strong>Keep the paper trail:</strong> the notice of adjudication, the referral, the response and the decision. A court will want them.</li></ul><p>Many decisions are paid at this stage. If yours is not, the next step is the court.</p>"
+    },
+    {
+      "h2": "Step 2: Enforcement in the Technology and Construction Court",
+      "html": "<p>An adjudicator's decision has no power of its own to compel payment. To enforce it you issue court proceedings, usually in the <strong>Technology and Construction Court (TCC)</strong>, which is part of the High Court and deals with these claims regularly. The TCC Guide explains that a claimant seeking to enforce an adjudicator's decision, or to apply for summary judgment under Part 24 of the Civil Procedure Rules, does not need to follow the usual pre-action protocol (TCC Guide, 2026 edition).</p><p>Typical enforcement claims are brought either with a Part 7 claim and an application for <strong>summary judgment</strong>, or under the Part 8 procedure where there are no substantial factual disputes. The TCC Guide notes that the application often asks for the normal time limits to be shortened, and the supporting evidence ordinarily includes the notice of intention to refer the dispute and the decision itself. GOV.UK has a page on <a href=\"https://www.gov.uk/guidance/take-a-case-to-the-technology-and-construction-court\" rel=\"nofollow noopener\">taking a case to the TCC</a>, including court fees and forms.</p><p>Because court procedure and costs rules are technical, most people take advice from a construction solicitor or barrister before issuing. Our <a href=\"/services/\">services page</a> explains how to find independent professionals.</p>"
+    },
+    {
+      "h2": "What arguments can stop enforcement?",
+      "html": "<p>The courts treat enforcement as a fast process and do not re-decide the merits. If the adjudicator answered the right question, even wrongly, the decision is normally enforced. The defences that can succeed are narrow:</p><ul><li><strong>Jurisdiction.</strong> The adjudicator had no power to decide the dispute, for example because there was no construction contract within the Act, or the dispute decided was not the one referred. Our guide on <a href=\"/blog/does-the-construction-act-apply-to-my-job/\">whether the Construction Act applies to your job</a> covers the first question.</li><li><strong>Natural justice.</strong> A serious breach of fair process, such as failing to give a party a fair chance to respond, which was material to the outcome.</li><li><strong>Payment mechanics.</strong> Where an earlier payment notice or pay less notice problem is part of the dispute, the validity of those notices may already have been decided. See <a href=\"/blog/smash-and-grab-adjudication/\">smash and grab adjudication</a>.</li></ul><p>The TCC Guide says a defendant's declaration claim to resist enforcement is only appropriate in limited circumstances. Raising weak points can also bring adverse costs, so the paying party should take advice early.</p>"
+    },
+    {
+      "h2": "Can the paying party delay or ask for a stay?",
+      "html": "<p>A paying party that has lost can ask the court to <strong>stay execution</strong> of the judgment, which means pausing enforcement. The court has discretion, and the usual question is whether the winning party could repay the money if the dispute is later reversed, for example because it is insolvent. A stay is not automatic, and it is not a way of simply buying time. The TCC Guide also says a stay of proceedings is not automatic on request.</p><p>If you are the winner and you worry about the other side's finances, act quickly. If you are the payer and genuinely believe a decision is wrong on the merits, the proper route is usually to pay and then bring your own court or arbitration challenge, within any time limits in your contract.</p>"
+    },
+    {
+      "h2": "After judgment: collecting the money",
+      "html": "<p>A court judgment can be enforced by the usual methods, such as using enforcement officers to take control of goods, third-party debt orders against money owed to the debtor, or charging orders. Which is best depends on what the debtor has. If the debtor is insolvent, a judgment may not translate into payment, so our <a href=\"/blog/contractor-insolvency/\">contractor insolvency</a> guide is worth reading. You may also be entitled to statutory interest on late sums: see <a href=\"/blog/late-payment-interest-construction-invoices/\">late payment interest on construction invoices</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is an adjudicator's decision enforceable in court?",
+      "a": "Yes. It is binding under section 108(3) of the Construction Act, and the courts, usually the Technology and Construction Court, will enforce it by summary judgment unless a narrow defence such as lack of jurisdiction or a serious breach of natural justice succeeds, as of December 2026."
+    },
+    {
+      "q": "What happens if the other party ignores the adjudicator's decision?",
+      "a": "Write to ask for payment by a set date, then issue enforcement proceedings, normally in the TCC. You do not have to follow the usual pre-action protocol when enforcing an adjudicator's decision."
+    },
+    {
+      "q": "Can a court change an adjudicator's decision?",
+      "a": "Not on enforcement. Courts do not re-decide the merits even if the decision may be wrong. The dispute can be reopened only through separate court or arbitration proceedings, if the contract and time limits allow."
+    },
+    {
+      "q": "Do I need a lawyer to enforce an adjudication decision?",
+      "a": "There is no rule that says you must, but court procedure and costs rules are technical, so most parties take advice from a construction solicitor or barrister first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Housing Grants, Construction and Regeneration Act 1996, section 108 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/53/section/108"
+    },
+    {
+      "title": "The Technology and Construction Court Guide, 2026 edition (Courts and Tribunals Judiciary)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/07/46.20_JO_Technology_and_Construction_Court_Guide_2026_WEB-4.1.pdf"
+    },
+    {
+      "title": "Take a case to the Technology and Construction Court (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/take-a-case-to-the-technology-and-construction-court"
+    }
+  ],
+  "related": [
+    "adjudication",
+    "construction-disputes",
+    "blog/adjudication-timetable-28-days"
+  ]
+}
