@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "slug": "blog/scheme-for-construction-contracts-payment-rules",
+  "type": "post",
+  "title": "Scheme for Construction Contracts: Default Payment Rules",
+  "description": "What is the Scheme for Construction Contracts? The default payment dates, notices and 17-day final date that apply when your UK building contract is silent.",
+  "h1": "The Scheme for Construction Contracts: what applies when your contract is silent",
+  "eyebrow": "Guide · Payments",
+  "intro": "Plenty of building jobs run on a quote, an email and a handshake. Others use a home-made contract with no proper payment terms. In England and Wales, the law then fills the gaps with a set of default rules called the Scheme for Construction Contracts. This guide explains when the Scheme applies and what its payment rules say, with the day counts. Position as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Construction_Site_-_geograph.org.uk_-_5415045.jpg/1920px-Construction_Site_-_geograph.org.uk_-_5415045.jpg",
+    "alt": "A building site with partly built walls and scaffolding",
+    "credit": "Anthony O'Neil / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Construction_Site_-_geograph.org.uk_-_5415045.jpg"
+  },
+  "keywords": [
+    "scheme for construction contracts",
+    "scheme for construction contracts payment",
+    "default payment terms construction contract",
+    "construction contract no payment terms",
+    "construction contract without written terms uk",
+    "17 days final date for payment",
+    "scheme for construction contracts 1998",
+    "construction act default payment rules",
+    "when does the scheme for construction contracts apply",
+    "payment due date construction contract uk"
+  ],
+  "cardText": "When the Scheme for Construction Contracts applies, and the default due dates, notices and final date for payment it sets.",
+  "sections": [
+    {
+      "h2": "What is the Scheme for Construction Contracts?",
+      "html": "<p>The Housing Grants, Construction and Regeneration Act 1996 (the Construction Act) requires qualifying construction contracts to contain certain payment and adjudication terms. Section 114 of the Act provides for a <strong>Scheme for Construction Contracts</strong>: a set of fallback provisions. Where a contract does not agree the matters the Act covers, the Scheme's provisions apply as implied terms of the contract (legislation.gov.uk).</p><p>For England and Wales the Scheme is the Scheme for Construction Contracts (England and Wales) Regulations 1998, as amended. Scotland and Northern Ireland have their own versions, so check which one applies to a job there. It has two main parts that matter in practice: Part I on adjudication and Part II on payment. This guide covers payment; our <a href=\"/adjudication/\">adjudication guide</a> covers the other.</p>"
+    },
+    {
+      "h2": "When does the Scheme apply to your contract?",
+      "html": "<p>Two questions decide it. First, is your agreement a qualifying construction contract at all? Not every job is: see <a href=\"/blog/does-the-construction-act-apply-to-my-job/\">does the Construction Act apply to my job?</a>, which covers the residential occupier exclusion that catches many homeowner projects.</p><p>Second, does the contract itself say enough about payment? If the parties have agreed how the amount and timing of payments are worked out, those terms stand. If they have agreed nothing, or the written terms do not meet the Act's requirements, the relevant Scheme paragraphs fill the gap. A contract can also be partly compliant, so only some Scheme rules may apply. Note that a verbal or emailed agreement can still be a construction contract, which is why the Scheme matters so often on small jobs.</p>"
+    },
+    {
+      "h2": "Default due dates under the Scheme",
+      "html": "<p>The Scheme's payment rules in Part II work as follows where the contract is silent (as of December 2026, from the Scheme text on legislation.gov.uk):</p><ul><li><strong>Stage or periodic payments</strong> (paragraph 4): due on the later of 7 days after the end of the relevant period, or the date the payee makes a claim. The relevant period is the period set by the contract or, if none can be worked out, 28 days (paragraph 12).</li><li><strong>Final payment</strong> (paragraphs 5 and 6): due on the later of 30 days after the work is completed, or the date the payee makes a claim. Paragraph 5 covers a \"relevant construction contract\", a term that excludes contracts specified or agreed to last less than 45 days; paragraph 6 covers shorter ones.</li><li><strong>Other payments</strong> (paragraph 7): due on the later of 7 days after completion of the related work, or the claim.</li></ul><p>The amount of a periodic payment is the value of work done to the end of the period, plus materials and other agreed sums, minus what has already been paid or is due (paragraph 2). It cannot exceed the contract price minus instalments already due.</p><p>The point many people miss: the due date can depend on you making a claim. Send a clear, dated application so there is no argument about when the clock started. Our <a href=\"/example-notices-and-letters/\">example notices and letters</a> include wording for this.</p>"
+    },
+    {
+      "h2": "The 17-day final date and the notices that go with it",
+      "html": "<p>The <strong>due date</strong> is when the payee becomes entitled to payment. The <strong>final date for payment</strong> is the deadline for the payer to actually pay. Under paragraph 8 of the Scheme, where the contract sets no final date, it is <strong>17 days</strong> after the due date.</p><p>Two notices run against that timetable:</p><ul><li><strong>Notice of the amount due</strong> (paragraph 9): where the contract has no payment notice mechanism, the payer must give notice no later than 5 days after the due date, stating the sum they consider due and how it was calculated. The sum can be zero.</li><li><strong>Notice of intention to pay less</strong> (paragraph 10): if no period is agreed, it must be given no later than 7 days before the final date for payment.</li></ul><p>These interact closely with the rules in <a href=\"/blog/payment-notice-vs-pay-less-notice/\">payment notice vs pay less notice</a> and <a href=\"/blog/how-to-write-a-pay-less-notice/\">how to write a valid pay less notice</a>. Missing the deadlines can leave the payer exposed to paying a claimed sum in full, as explained in our <a href=\"/blog/smash-and-grab-adjudication/\">smash and grab adjudication</a> guide.</p>"
+    },
+    {
+      "h2": "Worked example (illustrative)",
+      "html": "<p>Illustrative only, with made-up dates. A decorator agrees a loft conversion fit-out by email with no payment terms and the job is a qualifying contract lasting longer than 45 days. The decorator sends an invoice on 1 March for work done to date. Under the Scheme, the 7-day rule would make the due date 8 March at the earliest (the later of 7 days after the end of the relevant period and the claim). The final date for payment would then be 17 days later, 25 March. The client would need to send a notice of the amount they consider due by 13 March (5 days after the due date), and any notice of intention to pay less by 18 March (7 days before the final date). The dates move if the relevant period, the claim date or the completion date differ, so always count from your own facts.</p>"
+    },
+    {
+      "h2": "Why you are better off with proper written terms",
+      "html": "<p>The Scheme is a safety net, not a good contract. It says nothing about variations, extensions of time, defects or who bears risks, and its day counts may not suit your cash flow. Agreeing your own payment terms in writing, with dates that comply with the Act, avoids disputes over whose figures apply. Standard forms such as JCT and NEC include compliant payment mechanisms: see our guides to <a href=\"/jct-contracts/\">JCT contracts</a> and <a href=\"/nec-contracts/\">NEC contracts</a>.</p><p>If payment is already late, read <a href=\"/blog/late-payment-interest-construction-invoices/\">late payment interest on construction invoices</a> and, if needed, <a href=\"/blog/right-to-suspend-work-non-payment/\">the right to suspend work</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the Scheme for Construction Contracts?",
+      "a": "It is a set of default terms made under section 114 of the Construction Act. Where a qualifying construction contract does not agree payment or adjudication terms that meet the Act, the relevant Scheme provisions apply as implied terms. The England and Wales version is the 1998 regulations, as amended."
+    },
+    {
+      "q": "How long do I have to pay a contractor if there are no payment terms?",
+      "a": "Under the Scheme, the final date for payment is 17 days after the due date where the contract does not set one. The due date for periodic payments is the later of 7 days after the relevant period ends or the date of the claim, as of December 2026."
+    },
+    {
+      "q": "Does the Scheme apply to a verbal agreement?",
+      "a": "It can. If the work is a qualifying construction contract, the Act's payment rules apply whether the agreement is written or not, and the Scheme fills in missing terms. Evidence of what was agreed is much harder without writing, so keep records."
+    },
+    {
+      "q": "Does the same Scheme apply in Scotland and Northern Ireland?",
+      "a": "No. Scotland and Northern Ireland have their own Scheme regulations, so the day counts and paragraph numbers here are for England and Wales. Check the version for your job location."
+    }
+  ],
+  "related": ["construction-payments", "blog/does-the-construction-act-apply-to-my-job", "blog/pay-when-paid-clauses-construction", "blog/how-to-write-a-pay-less-notice"],
+  "sources": [
+    {"title": "Scheme for Construction Contracts (England and Wales) Regulations 1998, Part II: Payment (legislation.gov.uk)", "url": "https://www.legislation.gov.uk/uksi/1998/649/schedule/part/II"},
+    {"title": "Housing Grants, Construction and Regeneration Act 1996, section 114 (legislation.gov.uk)", "url": "https://www.legislation.gov.uk/ukpga/1996/53/section/114"}
+  ]
+}
