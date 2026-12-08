@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-08",
+  "date": "2026-12-08",
+  "slug": "blog/who-pays-adjudication-costs",
+  "type": "post",
+  "title": "Who Pays Adjudication Costs? Fees and Legal Costs",
+  "description": "Who pays adjudication costs in a UK construction dispute? The adjudicator's fees, section 108A, the Scheme default and your own legal costs explained.",
+  "h1": "Who pays the costs of a construction adjudication?",
+  "eyebrow": "Guide · Disputes",
+  "intro": "Adjudication is quick, but it is not free. Before you serve a notice of adjudication, it helps to know who pays the adjudicator, who pays for lawyers or experts, and whether the winner can recover anything from the loser. This guide explains the position under the Construction Act and the Scheme for Construction Contracts, as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Carr_Lane_Scaffolding%2C_Jul23.jpg/1920px-Carr_Lane_Scaffolding%2C_Jul23.jpg",
+    "alt": "Scaffolding poles and boards erected against a building",
+    "credit": "Hullian111 / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Carr_Lane_Scaffolding,_Jul23.jpg"
+  },
+  "keywords": [
+    "adjudication costs",
+    "who pays adjudication costs",
+    "adjudicator's fees",
+    "construction adjudication costs uk",
+    "adjudication legal costs",
+    "section 108a construction act",
+    "cost of adjudication",
+    "can i recover costs in adjudication",
+    "scheme for construction contracts adjudicator fees",
+    "adjudication fees jointly and severally liable"
+  ],
+  "cardText": "Adjudicator's fees, your own legal costs and what section 108A allows: who pays for a UK construction adjudication.",
+  "sections": [
+    {
+      "h2": "Two kinds of cost: the adjudicator's fees and your own",
+      "html": "<p>Most confusion comes from mixing up two different bills:</p><ul><li><strong>The adjudicator's fees and expenses.</strong> The person deciding the dispute charges for their time.</li><li><strong>Each party's own costs.</strong> Legal advice, a quantity surveyor or other expert, and the time your team spends preparing papers.</li></ul><p>The rules for each are different, and what your contract says matters more than most people expect. For how the process itself runs, see our guide to the <a href=\"/blog/adjudication-timetable-28-days/\">28-day adjudication timetable</a> and the overview of <a href=\"/adjudication/\">adjudication</a>.</p>"
+    },
+    {
+      "h2": "What the Scheme says about the adjudicator's fees",
+      "html": "<p>If your contract has no adjudication procedure that meets the Construction Act, the Scheme for Construction Contracts fills the gap. Paragraph 25 of the Scheme (England and Wales version, as amended from 1 October 2011) says the adjudicator is entitled to such <strong>reasonable amount as they determine</strong> for fees and expenses reasonably incurred. Subject to any contract term allowed by section 108A(2), the adjudicator may determine <strong>how the payment is apportioned</strong> between the parties, and the parties are <strong>jointly and severally liable</strong> for any sum that remains outstanding after that determination.</p><p>In plain terms: the adjudicator can say that the losing side should bear the fees, or split them. But if the adjudicator is not paid, they can ask either party for the full outstanding amount. The party who pays more than their share would then need to recover the balance from the other side. Many contracts use institutional rules instead of the Scheme, so check which procedure applies to you.</p>"
+    },
+    {
+      "h2": "Section 108A: limits on contract terms about costs",
+      "html": "<p>Section 108A of the Construction Act restricts contract terms that decide who pays the costs of an adjudication. Such a term is <strong>ineffective unless</strong> either:</p><ul><li>it is in writing, is contained in the construction contract and gives the adjudicator the power to allocate their fees and expenses between the parties; or</li><li>it is in writing and made after the notice of intention to refer the dispute to adjudication has been given.</li></ul><p>The effect is that a clause agreed at the start cannot simply force one party to pay everything whatever the result, unless the clause falls within one of those two exceptions. Section 108A came into force on 1 October 2011 in England and Wales and on 1 November 2011 in Scotland. It does not extend to Northern Ireland, which has its own construction contracts legislation, so take local advice there.</p>"
+    },
+    {
+      "h2": "Your own legal and expert costs: who bears them?",
+      "html": "<p>The Scheme does not contain a general rule that the loser pays the winner's legal costs. It says that a party may be assisted or represented by advisers or representatives, <strong>whether legally qualified or not</strong> (paragraph 16(1)), but it does not say who pays for them. So, as a starting point, expect to bear your own costs of preparing and presenting your case unless the contract, or a written agreement made after the notice of adjudication, says otherwise.</p><p>That is why it is worth weighing the amount in dispute against the cost of pursuing it. Under paragraph 12(b) of the Scheme the adjudicator must avoid unnecessary expense, and a tightly focused referral with the key documents attached keeps your own spend down too. If the claim is small, a negotiated settlement or <a href=\"/construction-mediation/\">construction mediation</a> may be cheaper.</p>"
+    },
+    {
+      "h2": "Practical ways to manage adjudication costs",
+      "html": "<ul><li><strong>Read the contract before you start.</strong> Look for a clause on adjudication costs and which rules or Scheme paragraphs apply.</li><li><strong>Ask the adjudicator for a fee estimate</strong> when they are appointed, and check how fees are calculated (hourly rate or fixed fee).</li><li><strong>Keep the dispute narrow.</strong> One clearly defined dispute is cheaper to argue than several tangled issues.</li><li><strong>Consider a post-notice costs agreement.</strong> Because section 108A allows a written agreement made after the notice, parties sometimes agree who bears the adjudicator's fees once the dispute is live.</li><li><strong>Plan for payment after the decision.</strong> If you win, you may still need to <a href=\"/blog/enforce-adjudicators-decision/\">enforce the adjudicator's decision</a>, which adds court costs to the picture.</li></ul><p class=\"note\"><strong>General information, not legal advice.</strong> What applies to you depends on your contract, the procedure that governs it and where the work is. Take advice from a qualified professional before acting on anything that matters.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the loser pay the adjudicator's fees?",
+      "a": "Often the adjudicator decides how their fees are apportioned, and may order the losing side to bear them. Under the Scheme, though, the parties stay jointly and severally liable to the adjudicator for any unpaid balance, so the adjudicator can ask either of you for the full amount."
+    },
+    {
+      "q": "Can I recover my legal costs from the other side after adjudication?",
+      "a": "The Scheme does not give a general right to recover legal costs. Whether you can depends on your contract, or on a written agreement made after the notice of adjudication, in line with section 108A. Check the wording and take advice."
+    },
+    {
+      "q": "Does section 108A apply in Northern Ireland?",
+      "a": "No. Section 108A extends to England, Wales and Scotland only. Northern Ireland has separate construction contracts legislation, so check the rules that apply there."
+    }
+  ],
+  "related": [
+    "adjudication",
+    "construction-disputes",
+    "blog/adjudication-timetable-28-days"
+  ],
+  "sources": [
+    {
+      "title": "Housing Grants, Construction and Regeneration Act 1996, section 108A (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/53/section/108A"
+    },
+    {
+      "title": "The Scheme for Construction Contracts (England and Wales) Regulations 1998, Schedule Part I (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/uksi/1998/649/schedule/part/I"
+    },
+    {
+      "title": "Housing Grants, Construction and Regeneration Act 1996, section 108 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/53/section/108"
+    }
+  ]
+}
