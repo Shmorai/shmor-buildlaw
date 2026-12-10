@@ -1,0 +1,86 @@
+{
+  "title": "How to Serve a Notice Under a Construction Contract",
+  "description": "How to serve a payment notice or pay less notice under a UK construction contract: what section 115 says, email vs post, and how to prove service.",
+  "h1": "How to serve a notice under a construction contract (and prove it)",
+  "eyebrow": "Guide · Notices",
+  "intro": "A payment notice or pay less notice that never validly reaches the other side can be worth nothing, however well it is written. Serving notices is dull, but it is where disputes about late or missing notices often start. This guide explains what section 115 of the Construction Act says about service, why your contract's own notice clause matters first, and how to keep proof. General information, not legal advice. Position as of December 2026.",
+  "cardText": "What the Construction Act says about serving notices, why the contract's own wording comes first, and how to prove service.",
+  "keywords": [
+    "how to serve a notice construction contract",
+    "serving payment notice",
+    "serve pay less notice",
+    "section 115 construction act",
+    "service of notices construction contract",
+    "email notice construction contract valid",
+    "notice address jct contract",
+    "construction notice by post or email",
+    "proof of service payment notice",
+    "valid notice construction uk"
+  ],
+  "sections": [
+    {
+      "h2": "Start with what your contract says about notices",
+      "html": "<p>Section 115 of the Housing Grants, Construction and Regeneration Act 1996 (the Construction Act) begins with a simple rule: <strong>the parties are free to agree the manner of service</strong> of any notice or other document under the contract. So the first place to look is the contract itself, including its particulars or appendix, not the Act.</p><p>Many standard forms and bespoke contracts say where notices must go (a named person or address), whether email is allowed, and sometimes what counts as the date of receipt. Check the notice clause and the contract details for your agreement before you send anything, and follow them to the letter. If you are unsure which contract terms apply, see our guides to <a href=\"/jct-contracts/\">JCT contracts</a> and <a href=\"/nec-contracts/\">NEC contracts</a>.</p>"
+    },
+    {
+      "h2": "What section 115 says if the contract is silent",
+      "html": "<p>If there is no agreement on service, or only to the extent that there is none, the default rules in section 115 apply. In summary:</p><ul><li><strong>Any effective means.</strong> A notice or other document may be served on a person by any effective means.</li><li><strong>Post.</strong> A notice that is addressed, pre-paid and delivered by post to the person's last known principal residence or principal business address, or, for a company, its registered or principal office, is treated as effectively served.</li><li><strong>Writing.</strong> A reference to a notice or document includes any form of communication in writing, and service is construed accordingly.</li><li><strong>Court documents.</strong> Documents for legal proceedings are not covered; court rules govern those.</li></ul><p>Note what the section does not do: it does not give a fixed deemed delivery date for ordinary post, and it does not say that email is always safe. \"Effective\" is the key word. Whether a particular method was effective can become an argument, so do not rely on it if you can avoid it.</p>"
+    },
+    {
+      "h2": "Email, post or hand delivery: which is safest?",
+      "html": "<p>The safest method is the one your contract names. Where the contract allows several, using two (for example email plus a recorded copy to the notice address) costs little and reduces the risk of a dispute.</p><ul><li><strong>Email.</strong> Fast, with a built-in timestamp. Use it only if the contract permits it or the other side has accepted notices by email in practice, and send to the address the contract names, not whoever you usually chat to.</li><li><strong>Special or recorded delivery.</strong> Gives a tracked record that something was delivered to the right address. Allow for the time it takes when a notice is deadline-driven.</li><li><strong>Hand delivery.</strong> Useful on tight deadlines. Get a signed and dated receipt or have a witness record the time and place.</li></ul><p>Whatever you choose, address the notice to the right party, such as the employer or paying party, and send it to the notice address in the contract. Our <a href=\"/example-notices-and-letters/\">free example notices</a> show typical wording.</p>"
+    },
+    {
+      "h2": "Why timing matters for payment notices",
+      "html": "<p>Payment and pay less notices run to strict timetables under the Act and most contracts, so the date of valid service can decide whether a notice is in time. We explain the difference between the two in <a href=\"/blog/payment-notice-vs-pay-less-notice/\">payment notice vs pay less notice</a> and the content they need in <a href=\"/blog/how-to-write-a-pay-less-notice/\">how to write a pay less notice</a>. See also <a href=\"/construction-payments/\">construction payments</a> for the wider process.</p><p>In practice: build in a margin. Do not send a notice on the last possible day if you can send it earlier, and do not assume that sending to a general inbox or site address will count.</p>"
+    },
+    {
+      "h2": "How to prove you served it",
+      "html": "<ul><li>Keep a copy of exactly what you sent, with the date.</li><li>Keep the email with its full header details, any attachment, and any delivery or read receipt.</li><li>Keep the postal receipt and tracking record, and note the address used.</li><li>For hand delivery, record who received it, when and where.</li><li>Log notices in one place so the dates are clear later, for example in an adjudication.</li></ul><p>If you are receiving notices, make sure the contract's notice address is up to date and that someone is checking it, especially over holiday periods. Our guide to <a href=\"/blog/construction-payment-deadlines-christmas/\">payment deadlines over Christmas</a> covers how holidays affect timing.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is an email a valid notice under a construction contract?",
+      "a": "It can be, but it depends. If the contract says how notices must be served, follow that. If it is silent, section 115 allows service by any effective means and treats writing as including any form of written communication, but whether email was effective can be argued. Use the method and address the contract names where possible."
+    },
+    {
+      "q": "What if the contract says nothing about how to serve notices?",
+      "a": "The default rules in section 115 of the Construction Act apply: any effective means, with postal delivery to the person's last known principal business address or a company's registered or principal office treated as effective service."
+    },
+    {
+      "q": "Does section 115 apply to all contracts?",
+      "a": "It applies to notices under a qualifying construction contract and for the purposes of Part II of the Act. Some contracts, such as many homeowner agreements, are outside the Act altogether; see our guide on whether the Construction Act applies to your job."
+    },
+    {
+      "q": "Can I serve a notice on a company by sending it to the site?",
+      "a": "Not safely unless the contract says so. For a company, the default rule refers to its registered or principal office, so check the notice clause and company details first."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Housing Grants, Construction and Regeneration Act 1996, section 115: Service of notices (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/53/section/115"
+    },
+    {
+      "title": "Scheme for Construction Contracts (England and Wales) Regulations 1998, Part II: Payment (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/uksi/1998/649/schedule/part/II"
+    }
+  ],
+  "updated": "2026-12-10",
+  "date": "2026-12-10",
+  "slug": "blog/how-to-serve-notice-construction-contract",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1774600166818-e554a4d4c376",
+    "alt": "Two women in hard hats reviewing blueprints indoors",
+    "credit": "Fiqih Alfarish",
+    "creditUrl": "https://unsplash.com/@fiqihalfarish"
+  },
+  "related": [
+    "blog/payment-notice-vs-pay-less-notice",
+    "blog/how-to-write-a-pay-less-notice",
+    "example-notices-and-letters",
+    "contract-administration"
+  ]
+}
