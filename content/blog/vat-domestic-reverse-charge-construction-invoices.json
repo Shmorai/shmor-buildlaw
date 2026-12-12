@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-12",
+  "date": "2026-12-12",
+  "slug": "blog/vat-domestic-reverse-charge-construction-invoices",
+  "type": "post",
+  "title": "VAT Reverse Charge for Construction Invoices",
+  "description": "How the VAT domestic reverse charge works on UK construction invoices: who must use it, end user rules, what the invoice must say and the cash-flow effect.",
+  "h1": "VAT domestic reverse charge: how it changes construction invoices",
+  "eyebrow": "Guide · Payments",
+  "intro": "Since 1 March 2021, many UK construction invoices no longer carry VAT that the customer pays to the supplier. Under the domestic reverse charge, the customer accounts for the VAT to HMRC instead. Get it wrong and a payment application, an invoice and a VAT return can all end up inconsistent. This guide explains, as of December 2026, when the charge applies, who counts as an end user, what the invoice must say and why it matters for cash flow. General information, not legal or tax advice.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/20230107_Construction_Site_Nuremberg.jpg/1920px-20230107_Construction_Site_Nuremberg.jpg",
+    "alt": "A large building site with cranes and scaffolding in Nuremberg",
+    "credit": "Flocci Nivis / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:20230107_Construction_Site_Nuremberg.jpg"
+  },
+  "keywords": [
+    "vat domestic reverse charge construction",
+    "vat reverse charge building services",
+    "reverse charge vat invoice wording",
+    "reverse charge vat cis",
+    "end user reverse charge vat",
+    "intermediary supplier reverse charge",
+    "construction vat reverse charge explained",
+    "vat reverse charge subcontractor",
+    "domestic reverse charge builders uk",
+    "reverse charge vat cash flow"
+  ],
+  "cardText": "When the VAT domestic reverse charge applies to UK construction work, who is an end user and what your invoice must show.",
+  "sections": [
+    {
+      "h2": "What is the VAT domestic reverse charge for construction?",
+      "html": "<p>Normally a supplier charges VAT on an invoice, pays it to HMRC, and the customer reclaims it. Under the domestic reverse charge for building and construction services, the supplier <strong>does not charge VAT</strong> on a covered supply. The customer instead records the VAT on its own VAT return as output tax and, subject to the normal rules, reclaims the same amount as input tax. HMRC's guidance says the invoice tax point must be on or after 1 March 2021 for the charge to apply.</p><p>The aim is to stop VAT being collected by a subcontractor and then not paid over, but the practical result for builders is a change to invoices, payment applications and cash flow. It sits alongside the <a href=\"/blog/cis-construction-industry-scheme-guide/\">Construction Industry Scheme</a>, because the two are linked.</p>"
+    },
+    {
+      "h2": "When does the reverse charge apply?",
+      "html": "<p>According to HMRC, you must use it if all of these are true:</p><ul><li>the supplier is VAT registered in the UK and supplies building and construction services;</li><li>the customer is VAT registered in the UK;</li><li><strong>payment for the supply is reported within the Construction Industry Scheme (CIS)</strong>;</li><li>the services are standard or reduced rated;</li><li>the supply is not a supply of workers by an employment business; and</li><li>the customer has not confirmed in writing that it is an end user or intermediary supplier.</li></ul><p>Work that is <strong>zero-rated</strong> is outside the charge. HMRC says the reverse charge does not apply to standard-rated items that are included in a zero-rated supply. Supplies to customers who are not VAT registered, such as many private homeowners, also fall outside it, and so do goods-only supplies such as hire of goods that are outside CIS. If the charge does not apply, normal VAT rules apply.</p>"
+    },
+    {
+      "h2": "End users and intermediary suppliers: when your customer opts out",
+      "html": "<p>Two kinds of customer can take a supply out of the reverse charge by notifying the supplier <strong>in writing</strong>:</p><ul><li><strong>An end user</strong> is a VAT- and CIS-registered business that does not make onward supplies of the building and construction services it receives. A property owner who simply uses the building is the typical example; a contractor who passes the work on to someone else usually is not.</li><li><strong>An intermediary supplier</strong> is a VAT- and CIS-registered business connected to an end user, either because it has a relevant interest in the same land as the works or because it is part of the same corporate group or undertaking.</li></ul><p>Notification is optional, but without it the supplier should apply the reverse charge. Once the customer has confirmed its status, the supplier charges VAT in the usual way. Keep that written confirmation with the contract file, because a dispute over whether VAT was due often comes down to who said what and when. If you are unsure whether your contract falls inside the construction rules at all, start with <a href=\"/blog/does-the-construction-act-apply-to-my-job/\">does the Construction Act apply to my job?</a>.</p>"
+    },
+    {
+      "h2": "What a reverse charge invoice must show",
+      "html": "<p>HMRC's technical guide says a reverse charge invoice should carry all the usual VAT invoice information and also:</p><ul><li>a statement that the <strong>reverse charge applies</strong> and that the customer must account for the VAT;</li><li>the reference \"reverse charge\" (HMRC gives \"VAT Act 1994 Section 55A applies\" as example wording);</li><li>the VAT due under the reverse charge, or the rate if the amount cannot be shown, but <strong>not added to the amount charged</strong>.</li></ul><p>The supplier does not record output tax on these sales; it records the net value only. The customer adds the VAT to its output tax and reclaims it as input tax if it is entitled to do so. Check the exact requirements in HMRC's guidance before you issue invoices, and ask your accountant if you are unsure.</p>"
+    },
+    {
+      "h2": "Contract and payment-notice points to check",
+      "html": "<p>The reverse charge is a tax rule, not a contract term, but it affects the money that changes hands. Points worth checking:</p><ul><li><strong>Does the contract price include or exclude VAT?</strong> If the contract adds VAT to the price, make sure everyone understands that VAT may not be payable to the supplier on reverse charge work.</li><li><strong>Do payment applications and notices state sums consistently?</strong> A mismatch between the figure in an application, a payment notice and the final invoice invites argument. For how notices work, see <a href=\"/blog/payment-notice-vs-pay-less-notice/\">payment notice vs pay less notice</a> and the overview of <a href=\"/construction-payments/\">construction payments</a>.</li><li><strong>Late payment.</strong> Interest and costs claims depend on what sum was properly due and when; see <a href=\"/blog/late-payment-interest-construction-invoices/\">late payment interest on construction invoices</a>.</li></ul><p>If the contract is silent or unclear, ask for the position to be confirmed in writing before the next application, rather than after a payment is short.</p>"
+    },
+    {
+      "h2": "Cash flow: why subcontractors feel it most",
+      "html": "<p>HMRC warns that subcontractors will receive less VAT on payments and should plan for the effect. It also says the reverse charge can mean a business makes <strong>net repayment claims</strong> to HMRC, and that businesses can apply to move to monthly VAT returns through their online VAT account. For a small firm that used to hold VAT between quarterly returns, losing that float can be noticeable. Build the change into pricing, forecasts and credit arrangements, and check that your accounting software can record reverse charge sales and purchases.</p><p class=\"note\"><strong>General information, not legal advice.</strong> What applies to you depends on your contract, the facts and where the work is, and the law changes. Check the sources below and take advice from a qualified professional before acting on anything that matters.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the VAT reverse charge apply to private homeowners?",
+      "a": "Not usually. HMRC lists supplies to private domestic customers who are not VAT registered as outside the charge, because the customer must be VAT registered in the UK. The supplier charges VAT in the normal way if the work is standard or reduced rated."
+    },
+    {
+      "q": "What if a subcontractor charges me VAT when the reverse charge applies?",
+      "a": "HMRC's customer guidance does not cover this scenario directly. Raise it with the supplier, ask for a corrected invoice and speak to your accountant or HMRC about how to treat the VAT on your return."
+    },
+    {
+      "q": "Does the reverse charge apply to materials-only supplies?",
+      "a": "HMRC lists the supply of goods alone, such as delivering materials to a site, as excluded when supplied on their own. Where labour and materials are supplied together and reported under CIS, the position depends on the supply, so check HMRC's technical guide."
+    },
+    {
+      "q": "Who decides whether my customer is an end user?",
+      "a": "The customer decides and notifies the supplier in writing. If no notification is given, the supplier should apply the reverse charge when the other conditions are met."
+    }
+  ],
+  "related": [
+    "construction-payments",
+    "blog/cis-construction-industry-scheme-guide",
+    "blog/late-payment-interest-construction-invoices",
+    "blog/payment-notice-vs-pay-less-notice"
+  ],
+  "sources": [
+    {
+      "title": "VAT domestic reverse charge for building and construction services (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/vat-domestic-reverse-charge-for-building-and-construction-services"
+    },
+    {
+      "title": "VAT reverse charge technical guide (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/vat-reverse-charge-technical-guide"
+    },
+    {
+      "title": "How to use the VAT reverse charge if you supply building and construction services (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/how-to-use-the-vat-reverse-charge-if-you-supply-building-and-construction-services"
+    },
+    {
+      "title": "How to use the VAT reverse charge if you buy building and construction services (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/how-to-use-the-vat-reverse-charge-if-you-buy-building-and-construction-services"
+    }
+  ]
+}
